@@ -1,0 +1,201 @@
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color: #0f0f0f;
+  background-color: #f6f6f6;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-size: 1.3em;
+}
+
+.form-section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input,
+textarea,
+button {
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+  font-size: 1em;
+  font-family: inherit;
+  width: 100%;
+  transition: border-color 0.25s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #396cd8;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+  background-color: #396cd8;
+  color: white;
+  border: none;
+  font-weight: 500;
+  width: auto;
+  padding: 10px 20px;
+}
+
+button:hover {
+  background-color: #2d5bb5;
+}
+
+button:active {
+  background-color: #244a99;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+.items-section {
+  margin-top: 30px;
+}
+
+#items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.item-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 15px;
+}
+
+.item-content {
+  flex: 1;
+  text-align: left;
+}
+
+.item-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2em;
+}
+
+.item-content p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.item-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 8px 15px;
+  font-size: 0.9em;
+}
+
+.btn-edit {
+  background-color: #4caf50;
+}
+
+.btn-edit:hover {
+  background-color: #45a049;
+}
+
+.btn-delete {
+  background-color: #f44336;
+}
+
+.btn-delete:hover {
+  background-color: #da190b;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+  font-style: italic;
+}
+
+#cancel-btn {
+  background-color: #999;
+}
+
+#cancel-btn:hover {
+  background-color: #777;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f6f6f6;
+    background-color: #1a1a1a;
+  }
+
+  .form-section,
+  .item-card {
+    background-color: #2f2f2f;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+
+  input,
+  textarea {
+    background-color: #1a1a1a;
+    color: #f6f6f6;
+    border-color: #444;
+  }
+
+  .item-content p {
+    color: #aaa;
+  }
+}
